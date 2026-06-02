@@ -1,0 +1,16 @@
+{
+  "name": "api-clima-cidades",
+  "version": "1.0.0",
+  "description": "API REST para consulta de clima e cidades brasileiras usando BrasilAPI",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
